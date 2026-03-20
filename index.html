@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS File Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="panel">
+        <h2>Настройки LMS файла</h2>
+        
+        <form id="generatorForm">
+            <div class="form-group">
+                <label for="project">Project (Название)</label>
+                <input type="text" id="project" placeholder="Например: Cash Vaultshire">
+            </div>
+
+            <div class="form-group">
+                <label for="domain">Domain (Домен)</label>
+                <input type="text" id="domain" placeholder="Например: cashvaultshire.org">
+            </div>
+
+            <div class="form-group">
+                <label for="geo">Geo (ГЕО)</label>
+                <input type="text" id="geo" placeholder="Например: Australia">
+            </div>
+
+            <div class="form-group">
+                <label for="language">Language (Язык)</label>
+                <input type="text" id="language" placeholder="Например: English">
+            </div>
+
+            <div class="form-group">
+                <label for="topicSelect">Topic (Тематика)</label>
+                <select id="topicSelect">
+                    <option value="AI-Driven Cryptocurrency Trading & Multi-Asset Investment">Крипта: AI-Driven Cryptocurrency Trading...</option>
+                    <option value="custom">Своё...</option>
+                </select>
+                <input type="text" id="topicCustom" class="hidden" placeholder="Введите свою тематику" style="margin-top: 8px;">
+            </div>
+
+            <div class="form-group">
+                <label for="audienceSelect">Audience (Аудитория)</label>
+                <select id="audienceSelect">
+                    <option value="Traders, Investors (Retail & Institutional)">Крипта: Traders, Investors (Retail & Institutional)</option>
+                    <option value="custom">Своё...</option>
+                </select>
+                <input type="text" id="audienceCustom" class="hidden" placeholder="Введите свою аудиторию" style="margin-top: 8px;">
+            </div>
+
+            <hr class="divider">
+
+            <div class="form-group">
+                <label for="brandSummary">Brand Summary</label>
+                <textarea id="brandSummary" rows="6" placeholder="Вставьте описание бренда сюда. Вы также можете использовать переменные {{PROJECT}}, {{GEO}} и т.д."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="keywords">Primary Keywords (по одному ключу в строке)</label>
+                <textarea id="keywords" rows="6" placeholder="Вставьте список ключевых слов сюда..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="content">Site Structure & Core Content Intent</label>
+                <textarea id="content" rows="12" placeholder="Вставьте H1, H2, H3 и основной контент сюда. Можно использовать метки {{PROJECT}}, {{GEO}} и т.д."></textarea>
+            </div>
+
+            <div class="buttons">
+                <button type="button" class="btn-primary" id="downloadBtn">Скачать TXT файл</button>
+                <button type="button" class="btn-secondary" id="clearBtn">Очистить форму</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="panel">
+        <h2>Предпросмотр</h2>
+        <pre id="preview"></pre>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
