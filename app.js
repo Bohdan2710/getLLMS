@@ -138,8 +138,8 @@ clearBtn.addEventListener('click', () => {
 
 downloadBtn.addEventListener('click', () => {
     const text = getGeneratedText();
-    const projectName = inputs.project.value.trim() || 'lms_project';
-    const fileName = projectName.replace(/\s+/g, '_').toLowerCase() + '_lms.txt';
+
+    const fileName = 'llms.txt';
 
     const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
     const link = document.createElement('a');
